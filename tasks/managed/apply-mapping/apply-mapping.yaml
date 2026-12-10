@@ -162,7 +162,7 @@ spec:
         - name: caCertPath
           value: $(params.caCertPath)
     - name: apply-mapping
-      image: quay.io/konflux-ci/release-service-utils@sha256:ca926981d89c5a92a4c4d2c25cac777c4f726d87581fe95646b95a8bdd8bdb5a
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:32a2b663dfeb25367d74f8ed4ceba34f74b2ef059e86360935fe8d360d70fc86
       computeResources:
         limits:
           memory: 128Mi
